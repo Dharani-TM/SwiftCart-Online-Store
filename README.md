@@ -33,6 +33,3 @@ No backend setup is required; the current authentication and shopping state are 
 - `js/` — store, cart, authentication, and logout logic
 - `img/` — local images
 - `appScreenshots/` — reference screenshots
-
-## Note
-This is a front-end demonstration store. Book cover images are loaded from external image sources, so an internet connection may be required for all covers to appear.
