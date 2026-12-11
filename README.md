@@ -32,4 +32,4 @@ No backend setup is required; the current authentication and shopping state are 
 - `css/` — stylesheets
 - `js/` — store, cart, authentication, and logout logic
 - `img/` — local images
-- `appScreenshots/` — reference screenshots
+
